@@ -35,7 +35,7 @@
 
 ## ปัญหาที่ 1 ส่องคำร้องขอ
 
-**เว็บไซต์ที่ใช้:** YouTube — <[](https://www.youtube.com/?hl=th&gl=TH&app=desktop
+**เว็บไซต์ที่ใช้:** YouTube — <[](https://www.dochord.com/54543/)
 
 ### 1.1 คำร้องขอที่บันทึกจาก DevTools (แท็บ Network)
 
@@ -43,7 +43,6 @@
 |:-----:|----------|:------:|:---------:|--------|
 | 1     | `ad_status.js`          | GET | 200 | JS |
 | 2     | `annotations_module.js` | GET | 200 | JS |
-| 3     | `base.js`               | GET | 200 | JS |
 
 <!-- ประเภท: HTML / CSS / รูป / JS · :---: คือจัดกึ่งกลาง ---: ชิดขวา :--- ชิดซ้าย -->
 
