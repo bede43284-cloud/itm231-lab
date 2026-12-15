@@ -35,7 +35,7 @@
 
 ## ปัญหาที่ 1 ส่องคำร้องขอ
 
-**เว็บไซต์ที่ใช้:** YouTube — <[](https://www.youtube.com/?hl=th&gl=TH&app=desktop)>
+**เว็บไซต์ที่ใช้:** YouTube — <[](https://www.youtube.com/?hl=th&gl=TH&app=desktop
 
 ### 1.1 คำร้องขอที่บันทึกจาก DevTools (แท็บ Network)
 
