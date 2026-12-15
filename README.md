@@ -141,17 +141,11 @@
 ผลจาก `git log --oneline`:
 
 ```text
-688ff24 (HEAD -> main, origin/main, origin/HEAD) ข้อ 4 และ 5 และ shop.php / ภาพ พร้อมส่ง
-569e42b ข้อ 2 และ 4
-0910054 ทดสอบการ commit ครั้งที่ 1
-5556a39 ข้อ 3
-e4de27a แก้ภาพ
-72e2a7a 2.1 กับ 2.2
-5ef83af 1.2 ถึง 1.4
-24a2e15 อัปเดตเนื้อหาข้อ 1.1
-f7ac6b7 ทำ 1.1 แล้ว
-e293727 เตรียมไฟล์งานบทที่ 1
-```
+9ea41f1 (HEAD -> main, origin/main, origin/HEAD) Correct repository link in README section
+bbf28c3 Rename README (2).md to README.md
+2be0556 Delete README.md
+f8af9da Add files via upload
+54baacb Initial commit
 
 ตรวจตนเองก่อนส่ง:
 
