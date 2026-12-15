@@ -135,7 +135,7 @@
 
 ## ปัญหาที่ 4 งานหายเพราะไม่มีประวัติ
 
-- **ลิงก์ Repository:** <[](https://github.com/bede43284-cloud/itm231-lab01)>
+- **ลิงก์ Repository:** <[([](https://github.com/bede43284-cloud/itm231-lab))>
 - **จำนวน commit:** 10 ครั้ง
 
 ผลจาก `git log --oneline`:
